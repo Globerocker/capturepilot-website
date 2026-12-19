@@ -50,3 +50,4 @@ All 40 topics in `blog-topics.json` have been written as of 2026-06-10.
 To expand the blog, add new topics to `blog-topics.json` and re-run the blog writer.
 
 _Re-verified 2026-12-18: all topics in blog-topics.json have pages. No new post written._
+- 2026-12-19: re-verified, all topics in blog-topics.json have pages.
